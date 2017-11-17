@@ -1,4 +1,3 @@
-# Proposal: Flink on PNDA
 
 ## What's Flink and why?
 
